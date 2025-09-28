@@ -1,0 +1,38 @@
+[
+    { 
+        "enemy": "Gnarled Sprite", 
+        "question": "What is the synonym of 'brave'?", 
+        "options": ["Strong", "Courageous", "Fearful"], 
+        "answer": "Courageous" 
+    },
+    { 
+        "enemy": "Whispering Shade", 
+        "question": "Which number is a prime number?", 
+        "options": ["9", "15", "11", "21"], 
+        "answer": "11" 
+    },
+    { 
+        "enemy": "Ancient Treant", 
+        "question": "What is the powerhouse of the cell?", 
+        "options": ["Nucleus", "Ribosome", "Mitochondrion"], 
+        "answer": "Mitochondrion" 
+    },
+    { 
+        "enemy": "Gloomfang Wolf", 
+        "question": "What is H<sub>2</sub>O commonly known as?", 
+        "options": ["Salt", "Water", "Methane", "Acid"], 
+        "answer": "Water" 
+    },
+    { 
+        "enemy": "Rock Golem", 
+        "question": "What is the largest planet in our solar system?", 
+        "options": ["Earth", "Jupiter", "Saturn"], 
+        "answer": "Jupiter" 
+    },
+    { 
+        "enemy": "Shadow Cat", 
+        "question": "How many continents are there?", 
+        "options": ["5", "6", "7", "8"], 
+        "answer": "7" 
+    }
+]

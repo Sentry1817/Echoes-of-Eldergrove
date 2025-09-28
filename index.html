@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echoes of Eldergrove</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="game-container">
+        <p id="high-score">High Score: 0</p>
+
+        <h1>Echoes of Eldergrove</h1>
+        <p id="intro-text">You are a warrior in an enchanted forest. Answer correctly to strike your foe!</p>
+        
+        <div id="game">
+            <div id="timer-container">
+                <div id="timer-bar"></div>
+            </div>
+
+            <div class="stats">
+                <strong>Your Health:</strong>
+                <div class="health-bar-container">
+                    <div class="health-bar animated" id="player-health-bar"></div>
+                </div>
+                <strong>Enemy Health:</strong>
+                <div class="health-bar-container">
+                    <div class="health-bar" id="enemy-health-bar"></div>
+                </div>
+            </div>
+
+            <p class="enemy" id="enemy-name"></p>
+            <p class="question-box" id="question"></p>
+            
+            <div id="options-container"></div>
+            
+            <p id="result"></p>
+            <button id="next-button" style="display: none;"></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
